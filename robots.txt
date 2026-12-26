@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://springforsheave.github.io/darktide-save-editor/sitemap.xml
